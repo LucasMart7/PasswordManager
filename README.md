@@ -1,4 +1,4 @@
-\# 🔐 Password Manager
+ 🔐 Password Manager
 
 
 
@@ -6,31 +6,21 @@ Um gerenciador de senhas seguro desenvolvido em C++ com proteção por PIN indiv
 
 
 
-\## ✨ Funcionalidades
+ ✨ Funcionalidades
 
 
 
-\- ✅ Cadastro seguro de senhas com PIN de 4 dígitos
+ ✅ Cadastro seguro de senhas com PIN de 4 dígitos
 
-\- ✅ Armazenamento persistente em arquivo
+ ✅ Armazenamento persistente em arquivo
 
-\- ✅ Acesso protegido por PIN individual
+ ✅ Acesso protegido por PIN individual
 
-\- ✅ Busca por site
+ ✅ Busca por site
 
-\- ✅ Interface de linha de comando amigável
+ ✅ Interface de linha de comando amigável
 
-\- ✅ Resumo de senhas sem revelar informações sensíveis
-
-
-
-\## 🛠️ Compilação
+ ✅ Resumo de senhas sem revelar informações sensíveis
 
 
-
-\### Usando Make (Recomendado)
-
-```bash
-
-make
 
