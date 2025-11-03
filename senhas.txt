@@ -1,1 +1,0 @@
-https://login.univesp.br/simplesaml/module.php/core/loginuserpass.php?AuthState=_71ff2252461c89352a502e027923d36cca9d6e96d0%3Ahttps%3A%2F%2Flogin.univesp.br%2Fsimplesaml%2Fsaml2%2Fidp%2FSSOService.php%3Fspentityid%3Dhttps%253A%252F%252Fava.univesp.br%252Funivesp-simplesamlphp_sp%26cookieTime%3D1762098237,24203802@aluno.univesp.br,Flam779581#,7795
